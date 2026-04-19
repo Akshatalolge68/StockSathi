@@ -69,7 +69,8 @@ export default function Dashboard() {
 
   useEffect(() => {
     // 1. Fetch live data
-    fetch("http://127.0.0.1:8000/api/dashboard")
+    const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+    fetch(`${API_URL}/api/dashboard`)
       .then((res) => res.json())
       .then((json) => {
         setData(json);

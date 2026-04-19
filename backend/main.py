@@ -245,4 +245,8 @@ def ai_chatbot(req: ChatRequest):
         return {"response": f"⚠️ AI System Error: {error_msg}", "status": "Error"}
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="127.0.0.1", port=8000)
+    import os
+    # For local dev, use 8000. For cloud (Render), use the $PORT env var.
+    port = int(os.environ.get("PORT", 8000))
+    # Use "0.0.0.0" to allow external connections from the internet (Vercel)
+    uvicorn.run(app, host="0.0.0.0", port=port)

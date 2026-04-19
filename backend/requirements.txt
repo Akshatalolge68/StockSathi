@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+supabase
+python-dotenv
+langchain-groq
+langgraph
+langchain
+langchain-community
