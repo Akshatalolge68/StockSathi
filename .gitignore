@@ -1,0 +1,30 @@
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Build Directories
+dist/
+.next/
+out/
+build/
+
+# Node Modules
+node_modules/
+
+# Python Cache & Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/models/*.joblib
+backend/models/*.pkl
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# IDE Folders
+.vscode/
+.idea/
